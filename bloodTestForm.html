@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Test Form</title>
+  <link rel="stylesheet" href="blood.css">
+</head>
+<body>
+  <div class="background-overlay">
+    <div class="glass-container">
+      <button onclick="window.history.back()" class="back-btn">← Back</button>
+      <h2>Blood Test Form</h2>
+      <form id="blood-test-form">
+        <!-- Patient Information -->
+        <h3>Patient Information</h3>
+        <div class="form-group">
+          <label for="patient-name">Patient Name</label>
+          <input type="text" id="patient-name" placeholder="Enter Patient Name" required />
+        </div>
+        <div class="form-group">
+          <label for="age-sex">Age / Sex</label>
+          <input type="text" id="age-sex" placeholder="e.g., 23 / F" required />
+        </div>
+        <div class="form-group">
+          <label for="referred-by">Referred By</label>
+          <input type="text" id="referred-by" placeholder="e.g., Dr. Rahul" required />
+        </div>
+        <div class="form-group">
+          <label for="reg-no">Reg. No. / UHID</label>
+          <input type="text" id="reg-no" placeholder="e.g., 2023 / 1222" required />
+        </div>
+        <div class="form-group">
+          <label for="investigations">Investigations</label>
+          <input type="text" id="investigations" placeholder="e.g., Blood Report" required />
+        </div>
+
+        <!-- Test Information -->
+        <h3>Test Information</h3>
+        <div class="form-group">
+          <label for="registered-on">Registered On</label>
+          <input type="date" id="registered-on" required />
+        </div>
+        <div class="form-group">
+          <label for="collected-on">Collected On</label>
+          <input type="date" id="collected-on" required />
+        </div>
+        <div class="form-group">
+          <label for="received-on">Received On</label>
+          <input type="date" id="received-on" required />
+        </div>
+        <div class="form-group">
+          <label for="reported-on">Reported On</label>
+          <input type="date" id="reported-on" required />
+        </div>
+
+        <h3>Hematology - Complete Blood Count (CBC)</h3>
+        <div class="form-group">
+          <label for="hemoglobin">Hemoglobin (g/dl) (12-15)</label>
+          <input type="number" step="0.1" id="hemoglobin" placeholder="e.g., 13.5" required />
+        </div>
+        <div class="form-group">
+          <label for="total-leukocyte-count">Total Leukocyte Count (cumm) (4000-11000)</label>
+          <input type="number" id="total-leukocyte-count" placeholder="e.g., 6000" required />
+        </div>
+        
+        <!-- Differential Leukocyte Count -->
+        <h4>Differential Leukocyte Count</h4>
+        <div class="form-group">
+          <label for="neutrophils">Neutrophils (%) (40-80)</label>
+          <input type="number" id="neutrophils" placeholder="e.g., 60" required />
+        </div>
+        <div class="form-group">
+          <label for="lymphocyte">Lymphocyte (%) (20-40)</label>
+          <input type="number" id="lymphocyte" placeholder="e.g., 30" required />
+        </div>
+        <div class="form-group">
+          <label for="eosinophils">Eosinophils (%) (1-6)</label>
+          <input type="number" id="eosinophils" placeholder="e.g., 4" required />
+        </div>
+        <div class="form-group">
+          <label for="monocytes">Monocytes (%) (2-10)</label>
+          <input type="number" id="monocytes" placeholder="e.g., 4" required />
+        </div>
+        <div class="form-group">
+          <label for="basophils">Basophils (%) (<2)</label>
+          <input type="number" id="basophils" placeholder="e.g., 1.5" required />
+        </div>
+
+        <!-- Additional Test Results -->
+        <h4>Additional Test Results</h4>
+        <div class="form-group">
+          <label for="platelet-count">Platelet Count (lakhs/cumm) (1.5-4.5)</label>
+          <input type="number" step="0.1" id="platelet-count" placeholder="e.g., 3.0" required />
+        </div>
+        <div class="form-group">
+          <label for="total-rbc-count">Total RBC Count (million/cumm) (3.9-4.8)</label>
+          <input type="number" step="0.1" id="total-rbc-count" placeholder="e.g., 4.5" required />
+        </div>
+        <div class="form-group">
+          <label for="hematocrit">Hematocrit Value, Hct (%) (36-46)</label>
+          <input type="number" id="hematocrit" placeholder="e.g., 40" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-corp-vol">Mean Corpuscular Volume, MCV (fL) (83-101)</label>
+          <input type="number" id="mean-corp-vol" placeholder="e.g., 90" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem">Mean Cell Hemoglobin, MCH (Pg) (27-32)</label>
+          <input type="number" id="mean-cell-hem" placeholder="e.g., 30" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem-con">Mean Cell Hemoglobin Concentration, MCHC (%) (31.5-34.5)</label>
+          <input type="number" step="0.1" id="mean-cell-hem-con" placeholder="e.g., 33.5" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem-con">Mean Platelet Volume, MPV (fL) (6.5-12)</label>
+          <input type="number" step="0.1" id="mean-cell-hem-con" placeholder="e.g., 8.5" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem-con">R.D.W. - SD (fL) (39-46)</label>
+          <input type="number" step="0.1" id="mean-cell-hem-con" placeholder="e.g., 42" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem-con">R.D.W. - CV (%) (11.6-14)</label>
+          <input type="number" step="0.1" id="mean-cell-hem-con" placeholder="e.g., 12.5" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem-con">P-LCR (%) (19.7-42.4)</label>
+          <input type="number" step="0.1" id="mean-cell-hem-con" placeholder="e.g., 26.5" required />
+        </div>
+        <div class="form-group">
+          <label for="mean-cell-hem-con">P.D.W. (fL) (9.6-15.2)</label>
+          <input type="number" step="0.1" id="mean-cell-hem-con" placeholder="e.g., 13.2" required />
+        </div>
+
+        <!-- Blood Group & Rh -->
+        <h3>Blood Group & Rh</h3>
+        <div class="form-group">
+          <label for="blood-group">ABO</label>
+          <input type="text" id="blood-group" placeholder="e.g., 11" required />
+        </div>
+        <div class="form-group">
+          <label for="rh-anti-d">Rh (ANTI -D)</label>
+          <input type="text" id="rh-anti-d" placeholder="e.g., 22" required />
+        </div>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+  document.getElementById('blood-test-form').addEventListener('submit', function (e) {
+    e.preventDefault(); 
+    
+    const formData = new FormData(this);
+    const data = {};
+    formData.forEach((value, key) => {
+      data[key] = value;
+    });
+
+    const authToken = 'your-authentication-token-here';
+
+    fetch('http://localhost:8080/api/lab', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${authToken}`, // Add the token here
+      },
+      body: JSON.stringify(data),
+    })
+    .then(response => response.json())
+    .then(data => {
+      alert('Form submitted successfully!');
+      console.log(data); // Handle response data if needed
+    })
+    .catch(error => {
+      alert('There was an error submitting the form.');
+      console.error('Error:', error);
+    });
+  });
+</script>
+
+</body>
+</html>

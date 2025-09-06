@@ -1,0 +1,129 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif, Arial; /* System font stack with fallback */
+  background-image: url('image/login.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.login-box .logo {
+  width: 140px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* System font stack with fallback */
+}
+
+.textbox {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.textbox input {
+  width: 100%;
+  padding: 12px;
+  padding-left: 35px;
+  margin: 10px 0;
+  border: 2px solid #4f5a5e;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: black;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* System font stack with fallback */
+}
+
+.error-message {
+  display: none; /* Initially hide the error message */
+  text-align: center;
+  color: white;
+  background-color: green;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.error-message.show {
+  display: block; /* Show the error message */
+  padding: 10px;
+}
+
+.textbox input:focus {
+  outline: none;
+  border-color: #6c7e74;
+}
+
+.textbox .icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: black;
+  font-size: 20px;
+}
+
+.textbox .eye {
+  position: absolute;
+  top: 50%;
+  right: -30px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: white;
+  font-size: 20px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn {
+  background-color: #008000;
+  color: white;
+  padding: 10px 0;
+  width: 48%;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* System font stack with fallback */
+}
+
+.btn:hover {
+  background-color: #61ed10;
+}

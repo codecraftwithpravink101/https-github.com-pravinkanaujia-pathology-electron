@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loading Screen</title>
+  <link rel="icon" href="image/pathology.png" /> 
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading-container">
+    <div id="content-box">
+      <img src="image/pathology.png" alt="Logo" id="logo" />
+      <div id="welcome-message">Welcome to Pathology</div>
+      <div id="loading-bar-container">
+        <div id="loading-bar"></div>
+        <div id="loading-percentage">0%</div> 
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let counter = 0;
+    const loadingBar = document.getElementById('loading-bar');
+    const loadingPercentage = document.getElementById('loading-percentage');
+
+    const interval = setInterval(() => {
+      counter++;
+      loadingBar.style.width = `${counter}%`;
+      loadingPercentage.textContent = `${counter}%`;  
+
+      if (counter >= 100) {
+        clearInterval(interval);
+        window.location.href = 'Login.html';
+      }
+    }, 40); 
+  </script>
+</body>
+</html>

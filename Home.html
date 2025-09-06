@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathology Lab Software</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo">Pathology Lab</div>
+            <div class="welcome-text">Welcome to the Pathology Lab Software</div>
+        </header>
+
+        <main class="dashboard">
+            <!-- Patient Info -->
+            <div class="card patient-info">
+                <img src="image/patient.png" alt="Patient" class="card-image">
+                <h3>Patient Information</h3>
+                <button class="btn">Search Patient</button>
+                <button onclick="window.electron.loadAddPatient()" class="btn">Add New Patient</button>
+            </div>
+
+            <!-- Test Categories -->
+            <div class="card test-categories">
+                <img src="image/test.png" alt="Test Categories" class="card-image">
+                <h3>Test Categories</h3>
+                <button onclick="window.electron.loadBloodTest()" class="btn">Blood Test</button>
+            </div>
+
+            <!-- Test Results -->
+            <div class="card test-results">
+                <img src="image/test-results.png" alt="Test Results" class="card-image">
+                <h3>Test Results</h3>
+                <button class="btn">View Results</button>
+                <button class="btn">Download Results</button>
+            </div>
+
+            <div class="card test-results">
+                <img src="image/test-results.png" alt="Test Results" class="card-image">
+                <h3>Test Results</h3>  
+                <button id="logout-button" class="btn">Logout</button>
+            </div>
+            
+            <!-- Modal for confirmation -->
+            <div id="confirmation-modal" class="modal">
+                <div class="modal-content">
+                    <h4>Are you sure you want to logout?</h4>
+                    <div class="modal-buttons">
+                        <button id="confirm-logout" class="btn">Yes</button>
+                        <button id="cancel-logout" class="btn">No</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        document.getElementById('logout-button').addEventListener('click', function() {
+    // Show confirmation modal
+    document.getElementById('confirmation-modal').style.display = 'flex';
+});
+
+document.getElementById('confirm-logout').addEventListener('click', function() {
+    // Redirect to login page if user confirms logout
+    window.location.href = 'Login.html';
+});
+
+document.getElementById('cancel-logout').addEventListener('click', function() {
+    // Hide the modal if user cancels
+    document.getElementById('confirmation-modal').style.display = 'none';
+});
+
+
+</script>
+</body>
+</html>
